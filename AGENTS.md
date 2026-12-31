@@ -1,0 +1,9 @@
+# Contributing safely
+
+Keep the reference gameplay, original files and controls intact. Keep Git changes, signing, publishing, tags, security decisions and release ownership with the maintainer. Submit focused changes with a failing case, observed result and remaining risks. Never include game content, credentials, captures, saves, generated configuration, logs, compiler outputs or private identifiers.
+
+Review the exact upstream source, versions, hashes, compiler environment, runtime dependencies and notices before using a new tool. Do not install or fetch dependencies implicitly. Test in an isolated local output. Never change Windows security settings, add exclusions, elevate the game or submit files to external services without explicit maintainer action. No hooks into other processes, anti-cheat interference, online play, network exceptions or system-wide replacements.
+
+The build and device-free cases are safe only after source and prerequisite review. Opening SteamVR, loading a headset runtime or playing the game requires explicit human authorization. Use a verified private game with separate Profile and local settings. Keep automated play silent. Verify original installation and save integrity before and after live work. Do not log full paths, display identifiers, device serials or raw controller reports in public evidence.
+
+Preserve the x86 ABI, verified hook identities, stock cadence, paired camera snapshot, full stereo geometry and one active input owner. No forced focus during play. Do not weaken registration checks or silently change controller identity rules. Update independent expectations when changing a profile. Changes to compiler settings, notices, prompts, input mappings, resource budgets or archive membership need focused regression checks. Distinguish software tests from actual driver and device observations. Follow docs/release.md for any packaged acceptance.

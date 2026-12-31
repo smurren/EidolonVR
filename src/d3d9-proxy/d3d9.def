@@ -1,0 +1,6 @@
+LIBRARY d3d9
+EXPORTS
+    D3DPERF_BeginEvent=_ProxyBeginEvent@8 @27
+    D3DPERF_EndEvent=_ProxyEndEvent@0 @28
+    D3DPERF_SetOptions=_ProxySetOptions@4 @32
+    Direct3DCreate9=_ProxyCreate9@4 @37

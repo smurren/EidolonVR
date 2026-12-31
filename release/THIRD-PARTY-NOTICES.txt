@@ -1,0 +1,60 @@
+EidolonVR | Third-party notices
+------------------------------
+
+Original EidolonVR source and original UI/glyph designs: see LICENSE.txt.
+Game data, stock HUD and fonts, platform artwork and SteamVR remain with
+their owners. The mod builds HUD artwork in a private game copy. It ships
+no game copy, external fonts, controller image packs or headset software.
+This community project is independent of the game and hardware vendors.
+
+Khronos OpenXR-SDK 1.1.65. Generated API headers, registry-generated loader code
+and the 32-bit Windows OpenXR loader are used under Apache-2.0, including
+dual Apache-2.0 OR MIT files for which we use Apache-2.0. See
+licenses/Apache-2.0.txt. No edits to SDK source. Built with a custom list of
+translation units and deterministic PE timestamps. The application keeps
+OpenXR 1.0. The extension name for Steam Frame is a string in the application.
+SDK commit, loader binary and archive identities are in the build record.
+
+Copyright (c) 2016, Oculus VR, LLC.
+Copyright (c) 2017 LunarG, Inc.
+Copyright (c) 2017 Valve Corporation
+Copyright (c) 2017-2019 LunarG, Inc.
+Copyright (c) 2017-2019 Valve Corporation
+Copyright (c) 2017-2019, LunarG, Inc.
+Copyright (c) 2017-2019, Valve Corporation
+Copyright (c) 2017-2026 The Khronos Group Inc.
+Copyright (c) 2018-2026 The Khronos Group Inc.
+Copyright (c) 2019 Collabora, Ltd.
+Copyright (c) 2019-2026 The Khronos Group Inc.
+Copyright (c) 2020-2021, Collabora, Ltd.
+Copyright (c) 2020-2026 The Khronos Group Inc.
+Copyright 2017-2026 The Khronos Group Inc.
+
+The SDK embeds JsonCpp 1.9.6. The loader statically includes its reader,
+value and writer. Copyright 2007-2010 Baptiste Lepilleur and The JsonCpp
+Authors and subsequent contributors, including InfoTeCS JSC. See the
+complete public-domain dedication, MIT alternative and disclaimer in
+licenses/JsonCpp.txt.
+
+Copyright (C) 2016 InfoTeCS JSC. All rights reserved.
+Copyright 2007-2010 Baptiste Lepilleur and The JsonCpp Authors
+Copyright 2007-2011 Baptiste Lepilleur and The JsonCpp Authors
+Copyright 2011 Baptiste Lepilleur and The JsonCpp Authors
+
+The renderer and loader are built with LLVM-MinGW for i686 UCRT. They
+incorporate LLVM runtime code (compiler-rt, libc++/ABI and libunwind as
+needed) under Apache-2.0 with LLVM Exceptions. See licenses/LLVM.txt.
+MinGW-w64 CRT startup, support and any incorporated threading routines
+are covered by the notices in licenses/COPYING.MinGW-w64-runtime.txt and
+COPYING.winpthreads.txt. We also include the toolchain's MinGW-w64 and
+Windows Store compatibility notices for reference. The toolchain and
+Windows SDKs are not part of the player download.
+
+Windows, .NET Framework, Windows system libraries, DirectX, UCRT, the game,
+Steam and SteamVR are separate prerequisites. The Windows .NET Framework
+compiler builds the two launchers. Existing Windows services provide its
+framework assemblies. The private game still needs its normal first-run
+prerequisites. No Microsoft runtime installer is bundled.
+
+The original and vendored notices apply to their respective components.
+Names and trademarks identify compatible software and controllers only.

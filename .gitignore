@@ -1,0 +1,14 @@
+/out/
+/inputs/
+/Game/
+/Profile/
+/Preparing-*/
+*.user
+*.log
+*.pdb
+*.obj
+*.exe
+*.dll
+*.zip
+.vs/
+.idea/
